@@ -17,6 +17,7 @@
     - [Definition/Verschlüsselung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
     - [Konfiguration der Ventile](Konfiguration-der-Ventile)
     - [Aufbau von Relationen](Aufbau-von-Relationen)
+    - [using bluetooth Xiaomi flowercare Devices](using-BLE)
     - [automatisches Update](Update-Automatisierung)
 1. [Steuerung via MQTT](Steuerung-via-MQTT)
 1. [Integration in FHEM](Integration-FHEM)
