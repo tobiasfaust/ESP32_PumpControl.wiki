@@ -2,6 +2,9 @@
   1. [Dokumentation](Home-(Version-Release-1))
 # Release V2
 1. [Überblick](Home)
+1. Start it
+    - [Start and Integration into your WLAN](SolaxModbusGateway/start-and-integration-into-locale-wifi)
+    - [Using wired ethernet instead of WiFi](SolaxModbusGateway/using-wired-ethernet)
 1. Aufbau der Hardware
     - [Anschluss von normalen Ventilen](Anschluss-von-normalen-Ventilen)
     - [Anschluss von bistabilen Ventilen](Anschluss-von-bistabilen-Ventilen)
