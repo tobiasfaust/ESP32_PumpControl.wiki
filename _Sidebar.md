@@ -12,8 +12,6 @@
     - [Anschluss eines analogen Füllstandssensors](Anschluss-einer-analogen-Messeinheit)
     - [Anschluss von 1Wire DS2408](Anschluss-von-OneWire-DS2408-Switches)
 1. Konfiguration
-    - [den Sketch bauen](Sketch-bauen)
-    - [Start und Einbindung ins lokale WiFi](Start-und-Einbindung-ins-lokale-WiFi)
     - [BasisKonfiguration](BasisKonfiguration)
     - [Konfiguration eines Sensors](Konfiguration-eines-Sensors)
     - [Definition/Verschlüsselung der Portnummern](Definition-Verschlüsserung-der-Portnummern)
