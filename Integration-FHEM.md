@@ -29,15 +29,15 @@ Hier ist die komplette FHEM Definition:
 <img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_index.jpeg">
 Hier ein Beispiel wie eine Visualisierung aussehen könnte. Das Sprinkle Symbol zeigt, ob das Ventil geöffnet/geschlossen ist. Mit einem Druck auf das Symbol wird ein Schaltvorgang (on-for-timer) sofort ausgelöst. Ein weiterer Druck schließt das Ventil vorzeit vor Ablauf des on-for-timers.
 <br><br>
+
+<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_settings_popup.png">
+
 Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batteriezustand beziehen sich auf den eingesetzten Bodenfeuchtesensor, hier ein Bluetooth Xiaomi Plant Sensor. Daneben die Online/Offline Statusanzeigen des Pumpcontrol- und Bodenfeuchte devices.
 <br><br>
 Mit dem Settings Symbol ganz rechts öffnet sich das Settings Menü mit dem man die im Device definierten Userreadings einstellen kann.
 <br><br>
 Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 <br><br>
-
-<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_settings_popup.png">
-
 
 Als Erstes muss das Template " **[template_sprinkle.html](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/template_sprinkle.html)** " definiert werden. Dieses kann unverändert aus github 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden.
 
