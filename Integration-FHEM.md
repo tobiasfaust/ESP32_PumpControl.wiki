@@ -34,7 +34,9 @@ Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batteriezustand be
 Mit dem Settings Symbol ganz rechts öffnet sich das Settings Menü mit dem man die im Device definierten Userreadings einstellen kann.
 <br><br>
 
-<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_settings_popup.png">
+<a href="images/examples/FHEMIntegration/ftui3_settings_popup.png" target="_blank" rel="noopener noreferrer">
+  <img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_settings_popup.png" alt="FTUI Settings Popup">
+</a>
 
 Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 <br><br>
