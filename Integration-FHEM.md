@@ -35,8 +35,9 @@ Mit dem Settings Symbol ganz rechts öffnet sich das Settings Menü mit dem man 
 <br><br>
 Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 <br><br>
-Popup für die Settings
-[[images/examples/FHEMIntegration/ftui3_settings_popup.png]]
+
+<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_settings_popup.png">
+
 
 Als Erstes muss das Template " **[template_sprinkle.html](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/template_sprinkle.html)** " definiert werden. Dieses kann unverändert aus github 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden.
 
