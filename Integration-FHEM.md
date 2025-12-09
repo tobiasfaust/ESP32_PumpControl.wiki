@@ -26,7 +26,10 @@ Hier ist die komplette FHEM Definition:
 
 
 ## Visualisierung im TabletUI
-<img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_index.jpeg">
+<a href="images/examples/FHEMIntegration/ftui3_index.jpeg" target="_blank" rel="noopener noreferrer">
+  <img align="right" width="400" height="300" src="images/examples/FHEMIntegration/ftui3_index.jpeg" alt="FTUI Visualization">
+</a>
+
 Hier ein Beispiel wie eine Visualisierung aussehen könnte. Das Sprinkle Symbol zeigt, ob das Ventil geöffnet/geschlossen ist. Mit einem Druck auf das Symbol wird ein Schaltvorgang (on-for-timer) sofort ausgelöst. Ein weiterer Druck schließt das Ventil vorzeit vor Ablauf des on-for-timers.
 <br><br>
 Die Anzeigen der Bodenfeuchte, des Nährstoffgehaltes und der Batteriezustand beziehen sich auf den eingesetzten Bodenfeuchtesensor, hier ein Bluetooth Xiaomi Plant Sensor. Daneben die Online/Offline Statusanzeigen des Pumpcontrol- und Bodenfeuchte devices.
