@@ -44,7 +44,7 @@ Mit dem Settings Symbol ganz rechts öffnet sich das Settings Menü mit dem man 
 Der Schalter für die Automatik aktiviert/deaktivert das DOIF.
 <br><br>
 
-Als Erstes muss das Template " **[template_sprinkle.html](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/template_sprinkle.html)** " definiert werden. Dieses kann unverändert aus github 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden.
+Als Erstes muss das Template **[template_sprinkle.html](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/template_sprinkle.html)** definiert werden. Dieses kann unverändert aus github 1:1 übernommen werden. Anschließend kann das Template im eigentlichen TabletUI Code eingebettet und mit Parametern gefüllt verwendet werden. Weiterhin muss das **[soil_moisture.svg](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/soil_moisture.svg)** ebenfalls in den FTU3-Order kopiert werden.
 
 Die folgende index.html Seite zeigt ein Beispiel. Die Parameter müssen ggf nach den vorherrschenden Namensgebungen angepasst werden. **[index.html](https://github.com/tobiasfaust/ESP32_PumpControl/blob/development/FHEM/index.html)**
 
